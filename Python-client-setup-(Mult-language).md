@@ -18,11 +18,11 @@ apt-get install git
 
 windows:
 
-[在Windows上安装服务端/客户端](https://github.com/bosspandamiki/shadowsocks-rss/wiki/Server-Setup-on-Windows)
+[在Windows上安装服务端/客户端](https://github.com/bosspandamiki/shadowsocksr/wiki/Server-Setup-on-Windows)
 
 ## 获取源代码 ##
 
-`git clone -b manyuser https://github.com/shadowsocksr-backup/shadowsocksr.git`
+`git clone -b manyuser https://github.com/bosspandamiki/shadowsocksr.git`
 
 执行完毕后会在当前目录新建一个shadowsocksr目录。
 
@@ -138,7 +138,7 @@ CentOS:
 
 Ubuntu/Debian: `apt-get install m2crypto git`
 
-Windows: [Server-Setup-on-Windows](https://github.com/bosspandamiki/shadowsocks-rss/wiki/Server-Setup-on-Windows)
+Windows: [Server-Setup-on-Windows](https://github.com/bosspandamiki/shadowsocksr/wiki/Server-Setup-on-Windows)
 
 ## Obtain source code ##
 
@@ -209,4 +209,4 @@ Default address: `127.0.0.1` Default port: 1080
 Note: Python client only supports SOCKS proxy.
 
 Install on Windows server:
-[https://github.com/bosspandamiki/shadowsocks-rss/wiki/Server-Setup-on-Windows](https://github.com/bosspandamiki/shadowsocks-rss/wiki/Server-Setup-on-Windows)
+[https://github.com/bosspandamiki/shadowsocksr/wiki/Server-Setup-on-Windows](https://github.com/bosspandamiki/shadowsocksr/wiki/Server-Setup-on-Windows)
