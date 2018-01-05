@@ -4,8 +4,8 @@
 
 不建议使用一键脚本安装，除非你自己能维护其功能，否则安装时若出了问题很难查，而且现在有不少不明来历的一键脚本内嵌后门程序。  
 此教程为单用户版，适合个人用户。如果你是站长，请查看多用户版教程：  
-[数据库多用户教程](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/Server-Setup(manyuser-with-mysql))  
-[json版多用户教程](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/Server-Setup(manyuser-with-mudbjson))（仅一台服务器适用）
+[数据库多用户教程](https://github.com/bosspandamiki/shadowsocks-rss/wiki/Server-Setup(manyuser-with-mysql))  
+[json版多用户教程](https://github.com/bosspandamiki/shadowsocks-rss/wiki/Server-Setup(manyuser-with-mudbjson))（仅一台服务器适用）
 
 ## 基本库安装 ##
 
@@ -25,7 +25,7 @@ apt-get install git
 
 ## 获取源代码 ##
 
-`git clone -b manyuser https://github.com/shadowsocksr-backup/shadowsocksr.git`
+`git clone -b manyuser https://github.com/bosspandamiki/shadowsocksr.git`
 
 执行完毕后此目录会新建一个shadowsocksr目录，其中根目录的是多用户版（即数据库版，个人用户请忽略这个），子目录中的是单用户版(即shadowsocksr/shadowsocks)。
 
@@ -80,7 +80,7 @@ tail -f /var/log/shadowsocksr.log
 
 如果你的ss目录是`~/shadowsocksr`，进入这里
 修改`user-config.json`中的`server_port`，`password`等字段，具体可参见：
-[https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/config.json](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/config.json)
+[https://github.com/bosspandamiki/shadowsocks/wiki/config.json](https://github.com/bosspandamiki/shadowsocks/wiki/config.json)
 
 运行子目录内的server.py：
 
@@ -118,7 +118,7 @@ tail -f /var/log/shadowsocksr.log
 
 ### 自启动 ###
 
-[System startup script](https://github.com/shadowsocksr-backup/shadowsocks-rss/wiki/System-startup-script)
+[System startup script](https://github.com/bosspandamiki/shadowsocks/wiki/System-startup-script)
 
 ## 客户端 ##
 
@@ -127,8 +127,8 @@ tail -f /var/log/shadowsocksr.log
 其他原版客户端只能以兼容的方式连接SSR服务器（SSR可兼容SS客户端）。
 
 * [Windows](https://github.com/bosspandamiki/shadowsocksr-csharp) / [OS X](https://github.com/shadowsocks/shadowsocks-iOS/wiki/Shadowsocks-for-OSX-Help) / [ShadowsocksX-NG](https://github.com/yichengchen/ShadowsocksX-R)
-* [Linux python](https://github.com/shadowsocksr-backup/shadowsocksr) / [Linux Qt](https://github.com/librehat/shadowsocks-qt5)
-* [Android](https://github.com/shadowsocksr-backup/shadowsocksr-android) / [iOS](https://github.com/shadowsocks/shadowsocks-iOS/wiki/Help) / [Shadowrocket](https://itunes.apple.com/us/app/shadowrocket/id932747118)
+* [Linux python](https://github.com/bosspandamiki/shadowsocksr) / [Linux Qt](https://github.com/librehat/shadowsocks-qt5)
+* [Android](https://github.com/bosspandamiki/shadowsocksr-android) / [iOS](https://github.com/shadowsocks/shadowsocks-iOS/wiki/Help) / [Shadowrocket](https://itunes.apple.com/us/app/shadowrocket/id932747118)
 * [OpenWRT](https://github.com/shadowsocks/openwrt-shadowsocks)
 
 OSX上可使用GoAgentX的SSR插件。在你本地的 PC 或手机上使用图形客户端。具体使用参见它们的使用说明。
