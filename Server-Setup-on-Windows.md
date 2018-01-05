@@ -5,11 +5,11 @@
 ![](https://cloud.githubusercontent.com/assets/493124/5639371/0b91b9fa-9650-11e4-9782-44526d25f2fa.png)
 
 * 安装 [OpenSSL for Windows](https://slproweb.com/products/Win32OpenSSL.html)
-* 安装 [git](http://git-scm.com/download/) 或 [手动下载zip源码包](https://github.com/shadowsocksr-backup/shadowsocksr)
+* 安装 [git](http://git-scm.com/download/) 或 [手动下载zip源码包](https://github.com/bosspandamiki/shadowsocksr)
 
 ## 获取源代码 ##
 
-`git clone -b manyuser https://github.com/shadowsocksr-backup/shadowsocksr.git`
+`git clone -b manyuser https://github.com/bosspandamiki/shadowsocksr.git`
 
 执行完毕后会在当前目录新建一个shadowsocksr目录。
 
